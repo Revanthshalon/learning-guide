@@ -26,6 +26,7 @@ Distributed-systems fundamentals:
 - Replication & Consistency Models — [learning](architecture-patterns/replication-and-consistency/learning.md) · [reference](architecture-patterns/replication-and-consistency/reference.md)
 - Consensus & Leader Election — [learning](architecture-patterns/consensus-and-leader-election/learning.md) · [reference](architecture-patterns/consensus-and-leader-election/reference.md)
 - Idempotency & Delivery Semantics — [learning](architecture-patterns/idempotency-and-delivery-semantics/learning.md) · [reference](architecture-patterns/idempotency-and-delivery-semantics/reference.md)
+- Optimistic vs Pessimistic Concurrency Control — [learning](architecture-patterns/optimistic-vs-pessimistic-concurrency/learning.md) · [reference](architecture-patterns/optimistic-vs-pessimistic-concurrency/reference.md)
 - Sharding — [learning](architecture-patterns/sharding/learning.md) · [reference](architecture-patterns/sharding/reference.md)
 
 Integration & data-flow patterns:
